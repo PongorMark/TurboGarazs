@@ -1,0 +1,76 @@
+<Window x:Class="TurboGarazs.AdatlapWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Jármű adatlap"
+        Width="460" Height="405"
+        Background="#F1F5F9"
+        WindowStartupLocation="CenterOwner">
+
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="White"
+                CornerRadius="16"
+                Padding="22"
+                BorderBrush="#E2E8F0"
+                BorderThickness="1">
+
+            <StackPanel>
+                <TextBlock Text="JÁRMŰ ADATLAP"
+                           FontSize="23"
+                           FontWeight="Bold"
+                           TextAlignment="Center"
+                           Foreground="#1E293B"
+                           Margin="0,0,0,20"/>
+
+                <TextBlock Text="Jármű neve"
+                           Foreground="#64748B"
+                           FontSize="13"/>
+
+                <TextBlock x:Name="NevText"
+                           Text="Villám"
+                           FontSize="22"
+                           FontWeight="Bold"
+                           Foreground="#2563EB"
+                           Margin="0,4,0,13"/>
+
+                <TextBlock x:Name="TipusText"
+                           Text="Típus: Autó"
+                           FontSize="16"
+                           Foreground="#334155"
+                           Margin="0,5"/>
+
+                <TextBlock x:Name="SebessegText"
+                           Text="Sebesség: 150 km/h"
+                           FontSize="16"
+                           Foreground="#334155"
+                           Margin="0,5"/>
+
+                <TextBlock x:Name="AllapotText"
+                           Text="Állapot: 100 / 100"
+                           FontSize="16"
+                           Foreground="#059669"
+                           Margin="0,5"/>
+
+                <TextBlock x:Name="PontText"
+                           Text="Pontszám: 0 pont"
+                           FontSize="16"
+                           Foreground="#D97706"
+                           Margin="0,5"/>
+            </StackPanel>
+        </Border>
+
+        <Button Grid.Row="1"
+                Content="Bezárás"
+                Click="Bezar_Click"
+                Height="43"
+                Margin="0,15,0,0"
+                Background="#2563EB"
+                Foreground="White"
+                FontWeight="Bold"
+                BorderThickness="0"/>
+    </Grid>
+</Window>
